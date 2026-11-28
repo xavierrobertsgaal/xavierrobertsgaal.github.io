@@ -93,8 +93,9 @@ body {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.55rem;
-  padding-top: 0.5rem;
+  gap: 0.3rem;
+  /* Puts the photo's top edge level with the h1's cap height */
+  padding-top: 0.28rem;
   font-family: var(--sans);
   font-size: 0.875rem;
 }
@@ -119,9 +120,9 @@ body {
   flex-direction: column;
   align-items: flex-start;
   align-self: stretch;
-  gap: 0.5rem;
-  margin-top: 0.55rem;
-  padding-top: 0.8rem;
+  gap: 0.3rem; /* same as .side, so every row shares one baseline pitch */
+  margin-top: 0.3rem;
+  padding-top: 0.625rem;
   border-top: 1px solid var(--lavender);
 }
 
@@ -132,6 +133,13 @@ body {
   color: var(--muted);
   text-decoration: none;
   transition: color 0.15s ease;
+}
+
+/* Icons are 12–14px; a fixed 14px slot (glyph centered in it) gives the
+   labels one shared left edge */
+.social svg {
+  flex: none;
+  width: 14px;
 }
 
 .social a:hover {
@@ -155,12 +163,13 @@ main > :first-child {
   box-shadow: 0 0 0 1px var(--lavender);
 }
 
-/* Rule margins are asymmetric on purpose: text lines carry ~7px of
+/* Rule margins are asymmetric on purpose: text lines carry ~6px of
    leading above their ink, images none, so equal-looking gaps need
-   smaller box gaps on the text side of each rule. */
+   smaller box gaps on the text side of each rule. Both sidebar rules
+   (this one and .social's border) sit ~16px from the ink on each side. */
 .siderule {
   width: 100%;
-  margin: 0.9rem 0 0.3rem;
+  margin: 0.77rem 0 0.35rem;
   border: none;
   border-top: 1px solid var(--lavender);
 }

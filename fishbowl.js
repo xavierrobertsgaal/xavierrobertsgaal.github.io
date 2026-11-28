@@ -9,9 +9,9 @@
   const KEY = "fishbowl.v1";
   const ROUNDS = [
     null,
-    { mode: "describe it", line: "Round 1: describe it — say anything but the word itself." },
+    { mode: "taboo", line: "Round 1: taboo — say anything but the word itself." },
     { mode: "one word", line: "Round 2: one word only — same words as before." },
-    { mode: "act it out", line: "Round 3: act it out — no words at all." },
+    { mode: "charades", line: "Round 3: charades — no words at all." },
   ];
   const TEAM_NAMES = ["Team Indigo", "Team Plum", "Team Ink", "Team Slate"];
 
@@ -31,6 +31,7 @@
         giverIndexByTeam: {}, // teamId -> rotating pointer into that team's members
         queue: [], // clue ids still in the bowl this round (current clue excluded)
         currentClueId: null,
+        setAside: [], // clue ids marked incorrect this turn — back in the bowl when it ends
         turnEndsAt: null, // wall-clock ms — the one source of truth for the timer
         skipsUsed: 0,
         turnScore: 0,
@@ -55,6 +56,7 @@
       const s = JSON.parse(raw);
       // Discard saves from a different schema or anything mangled.
       if (!s || s.version !== 1 || typeof s.phase !== "string" || !s.turn) return defaultState();
+      s.turn.setAside ??= []; // saves from before set-aside existed
       return s;
     } catch (e) {
       storageOk = false;
@@ -146,6 +148,7 @@
 
   function startTurn() {
     state.turn.skipsUsed = 0;
+    state.turn.setAside = [];
     state.turn.turnScore = 0;
     state.turn.currentClueId = state.turn.queue.shift();
     state.turn.turnEndsAt = Date.now() + state.config.turnSeconds * 1000;
@@ -161,7 +164,10 @@
     advanceClue(false); // guessed clues leave the bowl until next round
   }
   function markIncorrect() {
-    advanceClue(true); // no penalty — the clue just goes back into the bowl
+    // No point, and the clue sits out the rest of this turn so this team can't
+    // score it; endTurn puts it back in the bowl for whoever's next.
+    state.turn.setAside.push(state.turn.currentClueId);
+    advanceClue(false);
   }
   function skipClue() {
     if (state.turn.skipsUsed >= state.config.skipsPerTurn) return;
@@ -172,7 +178,10 @@
   function advanceClue(requeue) {
     if (requeue) state.turn.queue.push(state.turn.currentClueId);
     if (state.turn.queue.length === 0) {
-      endTurn(true); // bowl is empty — the round is over
+      state.turn.currentClueId = null; // consumed: guessed or set aside
+      // Bowl's empty. The round is over unless clues were set aside this turn,
+      // in which case only the turn is: they go back in for the next team.
+      endTurn(state.turn.setAside.length === 0, true);
       return;
     }
     state.turn.currentClueId = state.turn.queue.shift();
@@ -180,13 +189,15 @@
     render();
   }
 
-  function endTurn(roundOver) {
+  function endTurn(roundOver, emptied = false) {
     stopTick();
     // Time ran out with a clue still on screen: it wasn't guessed, so it goes
     // back into the bowl. (When the bowl empties, current was already consumed.)
-    if (!roundOver && state.turn.currentClueId) state.turn.queue.push(state.turn.currentClueId);
+    if (state.turn.currentClueId) state.turn.queue.push(state.turn.currentClueId);
+    state.turn.queue.push(...state.turn.setAside); // incorrect clues sat out this turn only
+    state.turn.setAside = [];
     const team = activeTeam();
-    state.turn.lastRecap = { teamId: team.id, points: state.turn.turnScore, roundOver };
+    state.turn.lastRecap = { teamId: team.id, points: state.turn.turnScore, roundOver, emptied };
     state.turn.giverIndexByTeam[team.id]++; // next time this team is up, next member gives
     state.turn.activeTeamIdx = (state.turn.activeTeamIdx + 1) % state.teams.length;
     state.turn.currentClueId = null;
@@ -354,6 +365,9 @@
   }
 
   function renderTurnEnd() {
+    $("fb-turnend-title").textContent = state.turn.lastRecap?.emptied
+      ? "Out of clues for this turn."
+      : "Time’s up.";
     $("fb-turn-recap").textContent = state.turn.lastRecap ? recapText(state.turn.lastRecap) : "";
     $("fb-scores-turnend").innerHTML = scoreboardHTML();
     $("fb-next-giver").innerHTML = nextUpHTML("Next up:");

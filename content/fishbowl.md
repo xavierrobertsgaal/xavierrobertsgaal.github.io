@@ -8,7 +8,7 @@ bare: true
 <p id="fb-storage-note" class="fb-meta" hidden>Saving is off in this browser — reloading will lose the game.</p>
 <section class="fb-screen" data-phase="setup">
   <h1>Fishbowl <svg class="fb-fish" viewBox="0 0 32 20" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="10" rx="10" ry="6.5"/><path d="M21 10l9-6.5v13z"/><circle cx="6.5" cy="8" r="1.4" fill="#141126"/></svg></h1>
-  <p class="fb-tagline">Describe it. One word. Act it out.</p>
+  <p class="fb-tagline">R1 – Taboo. R2 – One word. R3 – Charades.</p>
   <form id="fb-add-form" autocomplete="off">
     <input id="fb-name-input" type="text" placeholder="Who's playing?" maxlength="40" enterkeyhint="done" autocapitalize="words">
     <button type="submit" class="fb-btn fb-btn-chip">Add</button>
@@ -63,7 +63,7 @@ bare: true
   </div>
 </section>
 <section class="fb-screen" data-phase="turnEnd" hidden>
-  <p class="fb-title">Time&rsquo;s up.</p>
+  <p class="fb-title" id="fb-turnend-title">Time&rsquo;s up.</p>
   <p class="fb-aside" id="fb-turn-recap"></p>
   <div class="fb-scoreboard" id="fb-scores-turnend"></div>
   <p class="fb-line" id="fb-next-giver"></p>

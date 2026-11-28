@@ -60,6 +60,36 @@ TEMPLATE = """<!doctype html>
 """
 
 
+# Flags in content: write a flag emoji, or :california: / :maryland: /
+# :indiana: (no emoji exists), and render() inlines that flag's <symbol> from
+# flags.svg (official artwork, minified). Each token maps to the flag's name;
+# its symbol id is the name lowercased, spaces hyphenated.
+FLAGS = {
+    ":california:": "California",
+    ":maryland:": "Maryland",
+    ":indiana:": "Indiana",
+    "🇦🇺": "Australia",
+    "🇭🇺": "Hungary",
+    "🇳🇦": "Namibia",
+    "🇬🇧": "United Kingdom",
+}
+
+# Flags are toned toward the palette: true colour blended with a purple
+# duotone of its own luminance. FLAG_COLOUR is the share of true colour kept
+# (0 = pure purple-grey, 1 = untouched).
+FLAG_DUOTONE = ("#4a4370", "#ece8f8")  # dark, light
+FLAG_COLOUR = 0.35
+
+# Icons in content: put the token at the start of a link's text, e.g.
+# [:email: email](mailto:...). They draw in currentColor, so they take the
+# link's colour. All are the sidebar's glyphs, viewBoxes cropped to their ink.
+ICONS = {
+    ":email:": '<svg viewBox="2 4 20 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+    ":substack:": '<svg viewBox="1.5 3 21 21" fill="currentColor"><path d="M1.5 3h21v2.5h-21V3Zm0 5.2h21v2.5h-21V8.2Zm0 5.2V24l10.5-5.9L22.5 24V13.4h-21Z"/></svg>',
+    ":note:": '<svg viewBox="1.75 1.75 20.5 20.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+}
+
+
 def parse(text: str) -> tuple[dict, str]:
     """Split optional '---'-delimited frontmatter from the markdown body."""
     meta = {}
@@ -73,7 +103,65 @@ def parse(text: str) -> tuple[dict, str]:
 
 def render(text: str) -> str:
     """Markdown -> HTML with the extension set every page and partial shares."""
-    return markdown.markdown(text, extensions=["extra", "smarty"])
+    return glyphs(markdown.markdown(text, extensions=["extra", "smarty"]))
+
+
+def glyphs(html: str) -> str:
+    """Inline flag and icon tokens as SVGs. Icons lead the word after them;
+    flags (or a run of them) trail the word before them, plus any punctuation.
+    Each shares a nowrap span with its word (browsers otherwise break lines
+    beside inline SVGs, even across a no-break space), spaced from it by margin
+    rather than a space so a link's underline stops at its text. Pages with
+    flags get the #flag-tone filter."""
+    token = "|".join(map(re.escape, [*FLAGS, *ICONS]))
+    if not re.search(token, html):
+        return html
+    symbols = {
+        sid: (viewbox, body)
+        for sid, viewbox, body in re.findall(
+            r'<symbol id="([^"]+)" viewBox="([^"]+)">(.*?)</symbol>',
+            (ROOT / "flags.svg").read_text(),
+            re.S,
+        )
+    }
+
+    def svg(key: str) -> str:
+        if key in ICONS:  # decorative: the link text already says what it is
+            return ICONS[key].replace("<svg ", '<svg class="icon" aria-hidden="true" ', 1)
+        name = FLAGS[key]
+        viewbox, body = symbols[name.lower().replace(" ", "-")]
+        return (f'<svg class="flag" viewBox="{viewbox}" role="img" aria-label="{name}">'
+                f'<title>{name}</title><g filter="url(#flag-tone)">{body}</g></svg>')
+
+    def lead(match: re.Match) -> str:
+        run = "".join(map(svg, re.findall(token, match["run"])))
+        return f'<span class="glyphs lead">{run}{match["word"]}</span>'
+
+    def trail(match: re.Match) -> str:
+        run = "".join(map(svg, re.findall(token, match["run"])))
+        return f'<span class="glyphs trail">{match["word"]}{run}{match["punct"]}</span>'
+
+    word = rf"(?:(?!{token})[^\s<>])"  # a non-space character that doesn't start a glyph
+    icon, flag = ("|".join(map(re.escape, group)) for group in (ICONS, FLAGS))
+    html = re.sub(rf"(?P<run>{icon})\s*(?P<word>{word}+)", lead, html)
+    html = re.sub(rf"(?P<word>{word}*)\s*(?P<run>(?:{flag})(?:\s*(?:{flag}))*)(?P<punct>{word}*)", trail, html)
+    return html + flag_filter() if 'class="flag"' in html else html
+
+
+def flag_filter() -> str:
+    """The shared #flag-tone filter: per channel, FLAG_COLOUR of the true
+    colour plus the rest from the duotone at that pixel's luminance."""
+    dark, light = ([int(c[i:i + 2], 16) / 255 for i in (1, 3, 5)] for c in FLAG_DUOTONE)
+    k = FLAG_COLOUR
+    rows = []
+    for ch in range(3):
+        coeffs = [(1 - k) * (light[ch] - dark[ch]) * w for w in (0.2126, 0.7152, 0.0722)]
+        coeffs[ch] += k
+        rows.append(" ".join(f"{c:.4f}" for c in coeffs) + f" 0 {(1 - k) * dark[ch]:.4f}")
+    rows.append("0 0 0 1 0")
+    return ('<svg class="flag-defs" aria-hidden="true"><filter id="flag-tone" '
+            f'color-interpolation-filters="sRGB"><feColorMatrix values="{" ".join(rows)}"/>'
+            "</filter></svg>")
 
 
 def new_tab_links(html: str) -> str:

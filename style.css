@@ -209,6 +209,55 @@ li {
   margin-bottom: 0.5rem;
 }
 
+/* Inline glyphs (build.py's FLAGS and ICONS): emoji height, each at its own
+   proportions. A glyph leads its word (or trails it, before punctuation),
+   with a margin in place of a space. Flags (artwork in flags.svg) are toned
+   by the #flag-tone filter; icons draw in the surrounding text or link colour. */
+
+.glyphs {
+  white-space: nowrap;
+}
+
+.flag {
+  height: 0.8em;
+  vertical-align: -0.07em;
+}
+
+/* Icons' viewBoxes are cropped to their ink, so this is the glyph's own
+   height (about cap height) and the margins are true gaps: tighter to its
+   word than this face's narrow word space (~0.17em), so it reads as part of
+   its link rather than of the word before */
+.icon {
+  height: 0.62em;
+  margin: 0 0.16em 0 0.1em;
+  vertical-align: -0.01em;
+}
+
+/* Italic text leans back toward a leading icon; give it a little more room */
+em .icon {
+  margin-right: 0.22em;
+}
+
+.glyphs .flag + .flag,
+.glyphs.trail .flag:first-of-type {
+  margin-left: 0.3em;
+}
+
+.glyphs.trail .flag:last-of-type {
+  margin-right: 0.06em;
+}
+
+.flag {
+  border-radius: 2px;
+  box-shadow: 0 0 0 0.5px rgba(38, 35, 63, 0.18);
+}
+
+.flag-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
 /* Publications */
 
 .filters {

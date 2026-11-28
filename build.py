@@ -29,6 +29,7 @@ TEMPLATE = """<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>{{scripts}}
+<script data-goatcounter="https://xrg.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body class="page-{{page}}">
 <div class="layout">

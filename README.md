@@ -1,6 +1,6 @@
 # personal-website
 
-Markdown-first personal site for [Xavier Roberts-Gaal](https://xrg.scholars.harvard.edu), in the spirit of ankit.io.
+Markdown-first personal site for [Xavier Roberts-Gaal](https://xrg.scholars.harvard.edu).
 
 ## How it works
 

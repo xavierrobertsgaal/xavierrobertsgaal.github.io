@@ -370,8 +370,8 @@ z
     <g id="ytick_1">
      <g id="line2d_10"/>
      <g id="text_6">
-      <!-- Guesser has no history -->
-      <g style="fill: #203446" transform="translate(75.425827 99.577277) scale(0.114825 -0.114825)">
+      <!-- Guesser can’t see past moves -->
+      <g style="fill: #203446" transform="translate(39.051559 99.577277) scale(0.114825 -0.114825)">
        <defs>
         <path id="ArialMT-2a" d="M 2638 1797
 L 2638 2334
@@ -505,24 +505,26 @@ L 416 0
 z
 " transform="scale(0.015625)"/>
         <path id="ArialMT-3" transform="scale(0.015625)"/>
-        <path id="ArialMT-4b" d="M 422 0
-L 422 4581
-L 984 4581
-L 984 2938
-Q 1378 3394 1978 3394
-Q 2347 3394 2619 3248
-Q 2891 3103 3008 2847
-Q 3125 2591 3125 2103
-L 3125 0
-L 2563 0
-L 2563 2103
-Q 2563 2525 2380 2717
-Q 2197 2909 1863 2909
-Q 1613 2909 1392 2779
-Q 1172 2650 1078 2428
-Q 984 2206 984 1816
-L 984 0
-L 422 0
+        <path id="ArialMT-46" d="M 2588 1216
+L 3141 1144
+Q 3050 572 2676 248
+Q 2303 -75 1759 -75
+Q 1078 -75 664 370
+Q 250 816 250 1647
+Q 250 2184 428 2587
+Q 606 2991 970 3192
+Q 1334 3394 1763 3394
+Q 2303 3394 2647 3120
+Q 2991 2847 3088 2344
+L 2541 2259
+Q 2463 2594 2264 2762
+Q 2066 2931 1784 2931
+Q 1359 2931 1093 2626
+Q 828 2322 828 1663
+Q 828 994 1084 691
+Q 1341 388 1753 388
+Q 2084 388 2306 591
+Q 2528 794 2588 1216
 z
 " transform="scale(0.015625)"/>
         <path id="ArialMT-44" d="M 2588 409
@@ -588,39 +590,16 @@ L 984 0
 L 422 0
 z
 " transform="scale(0.015625)"/>
-        <path id="ArialMT-52" d="M 213 1659
-Q 213 2581 725 3025
-Q 1153 3394 1769 3394
-Q 2453 3394 2887 2945
-Q 3322 2497 3322 1706
-Q 3322 1066 3130 698
-Q 2938 331 2570 128
-Q 2203 -75 1769 -75
-Q 1072 -75 642 372
-Q 213 819 213 1659
-z
-M 791 1659
-Q 791 1022 1069 705
-Q 1347 388 1769 388
-Q 2188 388 2466 706
-Q 2744 1025 2744 1678
-Q 2744 2294 2464 2611
-Q 2184 2928 1769 2928
-Q 1347 2928 1069 2612
-Q 791 2297 791 1659
-z
-" transform="scale(0.015625)"/>
-        <path id="ArialMT-4c" d="M 425 3934
-L 425 4581
-L 988 4581
-L 988 3934
-L 425 3934
-z
-M 425 0
-L 425 3319
-L 988 3319
-L 988 0
-L 425 0
+        <path id="ArialMT-b6" d="M 388 3975
+L 388 4628
+L 991 4628
+L 991 4113
+Q 991 3694 894 3509
+Q 759 3256 475 3128
+L 338 3350
+Q 506 3419 589 3567
+Q 672 3716 681 3975
+L 388 3975
 z
 " transform="scale(0.015625)"/>
         <path id="ArialMT-57" d="M 1650 503
@@ -646,25 +625,97 @@ Q 1278 481 1403 481
 Q 1497 481 1650 503
 z
 " transform="scale(0.015625)"/>
-        <path id="ArialMT-5c" d="M 397 -1278
-L 334 -750
-Q 519 -800 656 -800
-Q 844 -800 956 -737
-Q 1069 -675 1141 -563
-Q 1194 -478 1313 -144
-Q 1328 -97 1363 -6
-L 103 3319
-L 709 3319
-L 1400 1397
-Q 1534 1031 1641 628
-Q 1738 1016 1872 1384
-L 2581 3319
-L 3144 3319
-L 1881 -56
-Q 1678 -603 1566 -809
-Q 1416 -1088 1222 -1217
-Q 1028 -1347 759 -1347
-Q 597 -1347 397 -1278
+        <path id="ArialMT-53" d="M 422 -1272
+L 422 3319
+L 934 3319
+L 934 2888
+Q 1116 3141 1344 3267
+Q 1572 3394 1897 3394
+Q 2322 3394 2647 3175
+Q 2972 2956 3137 2557
+Q 3303 2159 3303 1684
+Q 3303 1175 3120 767
+Q 2938 359 2589 142
+Q 2241 -75 1856 -75
+Q 1575 -75 1351 44
+Q 1128 163 984 344
+L 984 -1272
+L 422 -1272
+z
+M 931 1641
+Q 931 1000 1190 694
+Q 1450 388 1819 388
+Q 2194 388 2461 705
+Q 2728 1022 2728 1688
+Q 2728 2322 2467 2637
+Q 2206 2953 1844 2953
+Q 1484 2953 1207 2617
+Q 931 2281 931 1641
+z
+" transform="scale(0.015625)"/>
+        <path id="ArialMT-50" d="M 422 0
+L 422 3319
+L 925 3319
+L 925 2853
+Q 1081 3097 1340 3245
+Q 1600 3394 1931 3394
+Q 2300 3394 2536 3241
+Q 2772 3088 2869 2813
+Q 3263 3394 3894 3394
+Q 4388 3394 4653 3120
+Q 4919 2847 4919 2278
+L 4919 0
+L 4359 0
+L 4359 2091
+Q 4359 2428 4304 2576
+Q 4250 2725 4106 2815
+Q 3963 2906 3769 2906
+Q 3419 2906 3187 2673
+Q 2956 2441 2956 1928
+L 2956 0
+L 2394 0
+L 2394 2156
+Q 2394 2531 2256 2718
+Q 2119 2906 1806 2906
+Q 1569 2906 1367 2781
+Q 1166 2656 1075 2415
+Q 984 2175 984 1722
+L 984 0
+L 422 0
+z
+" transform="scale(0.015625)"/>
+        <path id="ArialMT-52" d="M 213 1659
+Q 213 2581 725 3025
+Q 1153 3394 1769 3394
+Q 2453 3394 2887 2945
+Q 3322 2497 3322 1706
+Q 3322 1066 3130 698
+Q 2938 331 2570 128
+Q 2203 -75 1769 -75
+Q 1072 -75 642 372
+Q 213 819 213 1659
+z
+M 791 1659
+Q 791 1022 1069 705
+Q 1347 388 1769 388
+Q 2188 388 2466 706
+Q 2744 1025 2744 1678
+Q 2744 2294 2464 2611
+Q 2184 2928 1769 2928
+Q 1347 2928 1069 2612
+Q 791 2297 791 1659
+z
+" transform="scale(0.015625)"/>
+        <path id="ArialMT-59" d="M 1344 0
+L 81 3319
+L 675 3319
+L 1388 1331
+Q 1503 1009 1600 663
+Q 1675 925 1809 1294
+L 2547 3319
+L 3125 3319
+L 1869 0
+L 1344 0
 z
 " transform="scale(0.015625)"/>
        </defs>
@@ -676,28 +727,34 @@ z
        <use xlink:href="#ArialMT-48" transform="translate(289 0)"/>
        <use xlink:href="#ArialMT-55" transform="translate(344.609375 0)"/>
        <use xlink:href="#ArialMT-3" transform="translate(377.90625 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(405.6875 0)"/>
-       <use xlink:href="#ArialMT-44" transform="translate(461.296875 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(516.90625 0)"/>
-       <use xlink:href="#ArialMT-3" transform="translate(566.90625 0)"/>
-       <use xlink:href="#ArialMT-51" transform="translate(594.6875 0)"/>
-       <use xlink:href="#ArialMT-52" transform="translate(650.296875 0)"/>
-       <use xlink:href="#ArialMT-3" transform="translate(705.90625 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(733.6875 0)"/>
-       <use xlink:href="#ArialMT-4c" transform="translate(789.296875 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(811.515625 0)"/>
-       <use xlink:href="#ArialMT-57" transform="translate(861.515625 0)"/>
-       <use xlink:href="#ArialMT-52" transform="translate(889.296875 0)"/>
-       <use xlink:href="#ArialMT-55" transform="translate(944.90625 0)"/>
-       <use xlink:href="#ArialMT-5c" transform="translate(978.203125 0)"/>
+       <use xlink:href="#ArialMT-46" transform="translate(405.6875 0)"/>
+       <use xlink:href="#ArialMT-44" transform="translate(455.6875 0)"/>
+       <use xlink:href="#ArialMT-51" transform="translate(511.296875 0)"/>
+       <use xlink:href="#ArialMT-b6" transform="translate(566.90625 0)"/>
+       <use xlink:href="#ArialMT-57" transform="translate(589.125 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(616.90625 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(644.6875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(694.6875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(750.296875 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(805.90625 0)"/>
+       <use xlink:href="#ArialMT-53" transform="translate(833.6875 0)"/>
+       <use xlink:href="#ArialMT-44" transform="translate(889.296875 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(944.90625 0)"/>
+       <use xlink:href="#ArialMT-57" transform="translate(994.90625 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(1022.6875 0)"/>
+       <use xlink:href="#ArialMT-50" transform="translate(1050.46875 0)"/>
+       <use xlink:href="#ArialMT-52" transform="translate(1133.765625 0)"/>
+       <use xlink:href="#ArialMT-59" transform="translate(1189.375 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(1239.375 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(1294.984375 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_11"/>
      <g id="text_7">
-      <!-- Guesser has history -->
-      <g style="fill: #203446" transform="translate(91.386441 148.796676) scale(0.114825 -0.114825)">
+      <!-- Guesser sees past moves -->
+      <g style="fill: #203446" transform="translate(60.753401 148.796676) scale(0.114825 -0.114825)">
        <use xlink:href="#ArialMT-2a"/>
        <use xlink:href="#ArialMT-58" transform="translate(77.78125 0)"/>
        <use xlink:href="#ArialMT-48" transform="translate(133.390625 0)"/>
@@ -706,25 +763,29 @@ z
        <use xlink:href="#ArialMT-48" transform="translate(289 0)"/>
        <use xlink:href="#ArialMT-55" transform="translate(344.609375 0)"/>
        <use xlink:href="#ArialMT-3" transform="translate(377.90625 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(405.6875 0)"/>
-       <use xlink:href="#ArialMT-44" transform="translate(461.296875 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(516.90625 0)"/>
-       <use xlink:href="#ArialMT-3" transform="translate(566.90625 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(594.6875 0)"/>
-       <use xlink:href="#ArialMT-4c" transform="translate(650.296875 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(672.515625 0)"/>
-       <use xlink:href="#ArialMT-57" transform="translate(722.515625 0)"/>
-       <use xlink:href="#ArialMT-52" transform="translate(750.296875 0)"/>
-       <use xlink:href="#ArialMT-55" transform="translate(805.90625 0)"/>
-       <use xlink:href="#ArialMT-5c" transform="translate(839.203125 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(405.6875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(455.6875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(511.296875 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(566.90625 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(616.90625 0)"/>
+       <use xlink:href="#ArialMT-53" transform="translate(644.6875 0)"/>
+       <use xlink:href="#ArialMT-44" transform="translate(700.296875 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(755.90625 0)"/>
+       <use xlink:href="#ArialMT-57" transform="translate(805.90625 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(833.6875 0)"/>
+       <use xlink:href="#ArialMT-50" transform="translate(861.46875 0)"/>
+       <use xlink:href="#ArialMT-52" transform="translate(944.765625 0)"/>
+       <use xlink:href="#ArialMT-59" transform="translate(1000.375 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(1050.375 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(1105.984375 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_12"/>
      <g id="text_8">
-      <!-- Archive has no history -->
-      <g style="fill: #203446" transform="translate(80.531932 215.242866) scale(0.114825 -0.114825)">
+      <!-- Archive gets no past moves -->
+      <g style="fill: #203446" transform="translate(52.45015 215.242866) scale(0.114825 -0.114825)">
        <defs>
         <path id="ArialMT-24" d="M -9 0
 L 1750 4581
@@ -744,38 +805,71 @@ Q 1975 3659 1816 3225
 L 1313 1881
 z
 " transform="scale(0.015625)"/>
-        <path id="ArialMT-46" d="M 2588 1216
-L 3141 1144
-Q 3050 572 2676 248
-Q 2303 -75 1759 -75
-Q 1078 -75 664 370
-Q 250 816 250 1647
-Q 250 2184 428 2587
-Q 606 2991 970 3192
-Q 1334 3394 1763 3394
-Q 2303 3394 2647 3120
-Q 2991 2847 3088 2344
-L 2541 2259
-Q 2463 2594 2264 2762
-Q 2066 2931 1784 2931
-Q 1359 2931 1093 2626
-Q 828 2322 828 1663
-Q 828 994 1084 691
-Q 1341 388 1753 388
-Q 2084 388 2306 591
-Q 2528 794 2588 1216
+        <path id="ArialMT-4b" d="M 422 0
+L 422 4581
+L 984 4581
+L 984 2938
+Q 1378 3394 1978 3394
+Q 2347 3394 2619 3248
+Q 2891 3103 3008 2847
+Q 3125 2591 3125 2103
+L 3125 0
+L 2563 0
+L 2563 2103
+Q 2563 2525 2380 2717
+Q 2197 2909 1863 2909
+Q 1613 2909 1392 2779
+Q 1172 2650 1078 2428
+Q 984 2206 984 1816
+L 984 0
+L 422 0
 z
 " transform="scale(0.015625)"/>
-        <path id="ArialMT-59" d="M 1344 0
-L 81 3319
-L 675 3319
-L 1388 1331
-Q 1503 1009 1600 663
-Q 1675 925 1809 1294
-L 2547 3319
-L 3125 3319
-L 1869 0
-L 1344 0
+        <path id="ArialMT-4c" d="M 425 3934
+L 425 4581
+L 988 4581
+L 988 3934
+L 425 3934
+z
+M 425 0
+L 425 3319
+L 988 3319
+L 988 0
+L 425 0
+z
+" transform="scale(0.015625)"/>
+        <path id="ArialMT-4a" d="M 319 -275
+L 866 -356
+Q 900 -609 1056 -725
+Q 1266 -881 1628 -881
+Q 2019 -881 2231 -725
+Q 2444 -569 2519 -288
+Q 2563 -116 2559 434
+Q 2191 0 1641 0
+Q 956 0 581 494
+Q 206 988 206 1678
+Q 206 2153 378 2554
+Q 550 2956 876 3175
+Q 1203 3394 1644 3394
+Q 2231 3394 2613 2919
+L 2613 3319
+L 3131 3319
+L 3131 450
+Q 3131 -325 2973 -648
+Q 2816 -972 2473 -1159
+Q 2131 -1347 1631 -1347
+Q 1038 -1347 672 -1080
+Q 306 -813 319 -275
+z
+M 784 1719
+Q 784 1066 1043 766
+Q 1303 466 1694 466
+Q 2081 466 2343 764
+Q 2606 1063 2606 1700
+Q 2606 2309 2336 2618
+Q 2066 2928 1684 2928
+Q 1309 2928 1046 2623
+Q 784 2319 784 1719
 z
 " transform="scale(0.015625)"/>
        </defs>
@@ -787,28 +881,32 @@ z
        <use xlink:href="#ArialMT-59" transform="translate(227.828125 0)"/>
        <use xlink:href="#ArialMT-48" transform="translate(277.828125 0)"/>
        <use xlink:href="#ArialMT-3" transform="translate(333.4375 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(361.21875 0)"/>
-       <use xlink:href="#ArialMT-44" transform="translate(416.828125 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(472.4375 0)"/>
-       <use xlink:href="#ArialMT-3" transform="translate(522.4375 0)"/>
-       <use xlink:href="#ArialMT-51" transform="translate(550.21875 0)"/>
-       <use xlink:href="#ArialMT-52" transform="translate(605.828125 0)"/>
-       <use xlink:href="#ArialMT-3" transform="translate(661.4375 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(689.21875 0)"/>
-       <use xlink:href="#ArialMT-4c" transform="translate(744.828125 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(767.046875 0)"/>
-       <use xlink:href="#ArialMT-57" transform="translate(817.046875 0)"/>
-       <use xlink:href="#ArialMT-52" transform="translate(844.828125 0)"/>
-       <use xlink:href="#ArialMT-55" transform="translate(900.4375 0)"/>
-       <use xlink:href="#ArialMT-5c" transform="translate(933.734375 0)"/>
+       <use xlink:href="#ArialMT-4a" transform="translate(361.21875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(416.828125 0)"/>
+       <use xlink:href="#ArialMT-57" transform="translate(472.4375 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(500.21875 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(550.21875 0)"/>
+       <use xlink:href="#ArialMT-51" transform="translate(578 0)"/>
+       <use xlink:href="#ArialMT-52" transform="translate(633.609375 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(689.21875 0)"/>
+       <use xlink:href="#ArialMT-53" transform="translate(717 0)"/>
+       <use xlink:href="#ArialMT-44" transform="translate(772.609375 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(828.21875 0)"/>
+       <use xlink:href="#ArialMT-57" transform="translate(878.21875 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(906 0)"/>
+       <use xlink:href="#ArialMT-50" transform="translate(933.78125 0)"/>
+       <use xlink:href="#ArialMT-52" transform="translate(1017.078125 0)"/>
+       <use xlink:href="#ArialMT-59" transform="translate(1072.6875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(1122.6875 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(1178.296875 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_13"/>
      <g id="text_9">
-      <!-- Archive has history -->
-      <g style="fill: #203446" transform="translate(96.492546 264.462265) scale(0.114825 -0.114825)">
+      <!-- Archive gets past moves -->
+      <g style="fill: #203446" transform="translate(68.410764 264.462265) scale(0.114825 -0.114825)">
        <use xlink:href="#ArialMT-24"/>
        <use xlink:href="#ArialMT-55" transform="translate(66.703125 0)"/>
        <use xlink:href="#ArialMT-46" transform="translate(100 0)"/>
@@ -817,17 +915,21 @@ z
        <use xlink:href="#ArialMT-59" transform="translate(227.828125 0)"/>
        <use xlink:href="#ArialMT-48" transform="translate(277.828125 0)"/>
        <use xlink:href="#ArialMT-3" transform="translate(333.4375 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(361.21875 0)"/>
-       <use xlink:href="#ArialMT-44" transform="translate(416.828125 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(472.4375 0)"/>
-       <use xlink:href="#ArialMT-3" transform="translate(522.4375 0)"/>
-       <use xlink:href="#ArialMT-4b" transform="translate(550.21875 0)"/>
-       <use xlink:href="#ArialMT-4c" transform="translate(605.828125 0)"/>
-       <use xlink:href="#ArialMT-56" transform="translate(628.046875 0)"/>
-       <use xlink:href="#ArialMT-57" transform="translate(678.046875 0)"/>
-       <use xlink:href="#ArialMT-52" transform="translate(705.828125 0)"/>
-       <use xlink:href="#ArialMT-55" transform="translate(761.4375 0)"/>
-       <use xlink:href="#ArialMT-5c" transform="translate(794.734375 0)"/>
+       <use xlink:href="#ArialMT-4a" transform="translate(361.21875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(416.828125 0)"/>
+       <use xlink:href="#ArialMT-57" transform="translate(472.4375 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(500.21875 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(550.21875 0)"/>
+       <use xlink:href="#ArialMT-53" transform="translate(578 0)"/>
+       <use xlink:href="#ArialMT-44" transform="translate(633.609375 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(689.21875 0)"/>
+       <use xlink:href="#ArialMT-57" transform="translate(739.21875 0)"/>
+       <use xlink:href="#ArialMT-3" transform="translate(767 0)"/>
+       <use xlink:href="#ArialMT-50" transform="translate(794.78125 0)"/>
+       <use xlink:href="#ArialMT-52" transform="translate(878.078125 0)"/>
+       <use xlink:href="#ArialMT-59" transform="translate(933.6875 0)"/>
+       <use xlink:href="#ArialMT-48" transform="translate(983.6875 0)"/>
+       <use xlink:href="#ArialMT-56" transform="translate(1039.296875 0)"/>
       </g>
      </g>
     </g>
@@ -1085,7 +1187,7 @@ L 278.763159 260.282494
    </g>
   </g>
   <g id="text_18">
-   <!-- Spymasters repeated clues more when told the guesser lacked history -->
+   <!-- Spymasters repeated clues more often when told the guesser lacked the record -->
    <g style="fill: #203446" transform="translate(21.42 31.519263) scale(0.187895 -0.187895)">
     <defs>
      <path id="Spectral-SemiBold-1b" d="M 1715 -64
@@ -1524,6 +1626,84 @@ Q 1203 621 1376 429
 Q 1549 237 1818 237
 z
 " transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-594" d="M 282 0
+L 282 102
+L 698 307
+L 698 2611
+L 205 2611
+L 205 2906
+L 698 2906
+L 698 3078
+Q 698 3341 838 3638
+Q 979 3936 1216 4198
+Q 1453 4461 1737 4627
+Q 2022 4794 2310 4794
+Q 2490 4794 2566 4730
+Q 2643 4666 2643 4576
+Q 2643 4550 2636 4515
+Q 2630 4480 2624 4442
+L 2554 4141
+L 1754 4346
+Q 1606 4211 1523 3939
+Q 1440 3667 1440 3264
+L 1440 2906
+L 2950 2906
+L 3520 3610
+L 3610 3610
+L 3610 2906
+L 4474 2906
+L 4474 2611
+L 3610 2611
+L 3610 710
+Q 3610 550 3750 470
+Q 3891 390 4090 390
+Q 4205 390 4304 403
+Q 4403 416 4493 435
+L 4512 429
+L 4512 339
+Q 4422 186 4198 61
+Q 3974 -64 3680 -64
+Q 3328 -64 3097 102
+Q 2867 269 2867 570
+L 2867 2611
+L 1440 2611
+L 1440 301
+L 1914 102
+L 1914 0
+L 282 0
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-141" d="M 243 0
+L 243 102
+L 659 307
+L 659 2240
+L 262 2528
+L 262 2592
+L 1274 2970
+L 1338 2970
+L 1395 2496
+L 1427 2496
+Q 1664 2726 1885 2848
+Q 2106 2970 2387 2970
+Q 2771 2970 3017 2774
+Q 3264 2579 3264 2195
+L 3264 307
+L 3680 102
+L 3680 0
+L 2144 0
+L 2144 102
+L 2522 307
+L 2522 1920
+Q 2522 2163 2371 2294
+Q 2221 2426 1990 2426
+Q 1843 2426 1676 2374
+Q 1510 2323 1402 2234
+L 1402 307
+L 1779 102
+L 1779 0
+L 243 0
+z
+" transform="scale(0.015625)"/>
      <path id="Spectral-SemiBold-14a" d="M 1248 0
 L 218 2618
 L -192 2803
@@ -1578,37 +1758,6 @@ Q 2221 2426 1990 2426
 Q 1843 2426 1676 2374
 Q 1510 2323 1402 2234
 L 1402 294
-L 1779 102
-L 1779 0
-L 243 0
-z
-" transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-141" d="M 243 0
-L 243 102
-L 659 307
-L 659 2240
-L 262 2528
-L 262 2592
-L 1274 2970
-L 1338 2970
-L 1395 2496
-L 1427 2496
-Q 1664 2726 1885 2848
-Q 2106 2970 2387 2970
-Q 2771 2970 3017 2774
-Q 3264 2579 3264 2195
-L 3264 307
-L 3680 102
-L 3680 0
-L 2144 0
-L 2144 102
-L 2522 307
-L 2522 1920
-Q 2522 2163 2371 2294
-Q 2221 2426 1990 2426
-Q 1843 2426 1676 2374
-Q 1510 2323 1402 2234
-L 1402 307
 L 1779 102
 L 1779 0
 L 243 0
@@ -1705,30 +1854,6 @@ L 1830 0
 L 243 0
 z
 " transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-13c" d="M 1037 3654
-Q 851 3654 729 3779
-Q 608 3904 608 4090
-Q 608 4275 729 4396
-Q 851 4518 1037 4518
-Q 1222 4518 1347 4396
-Q 1472 4275 1472 4090
-Q 1472 3904 1347 3779
-Q 1222 3654 1037 3654
-z
-M 269 0
-L 269 102
-L 685 307
-L 685 2240
-L 288 2547
-L 288 2618
-L 1363 2970
-L 1427 2970
-L 1427 307
-L 1818 102
-L 1818 0
-L 269 0
-z
-" transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#Spectral-SemiBold-1b"/>
     <use xlink:href="#Spectral-SemiBold-143" transform="translate(55.5 0)"/>
@@ -1761,42 +1886,50 @@ z
     <use xlink:href="#Spectral-SemiBold-145" transform="translate(1355.078125 0)"/>
     <use xlink:href="#Spectral-SemiBold-138" transform="translate(1396.375 0)"/>
     <use xlink:href="#Spectral-SemiBold-3" transform="translate(1445.46875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-14a" transform="translate(1470.46875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(1544.265625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1604.5625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-141" transform="translate(1653.65625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1713.953125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-147" transform="translate(1738.953125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-142" transform="translate(1775.84375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13f" transform="translate(1830.25 0)"/>
-    <use xlink:href="#Spectral-SemiBold-137" transform="translate(1861.546875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1918.84375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-147" transform="translate(1943.84375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(1981.140625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2041.4375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2090.53125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13a" transform="translate(2115.53125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-148" transform="translate(2169.828125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2227.625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-146" transform="translate(2276.71875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-146" transform="translate(2319.21875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2362.71875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-145" transform="translate(2411.8125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2453.109375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13f" transform="translate(2478.109375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-134" transform="translate(2509.40625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-136" transform="translate(2559.8125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13e" transform="translate(2607.609375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2664.015625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-137" transform="translate(2713.8125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2771.109375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(2796.109375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13c" transform="translate(2856.109375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-146" transform="translate(2888.609375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-147" transform="translate(2931.515625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-142" transform="translate(2968.40625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-145" transform="translate(3022.8125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-14c" transform="translate(3064.8125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-142" transform="translate(1470.46875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-594" transform="translate(1524.46875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1597.265625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(1646.359375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1706.65625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-14a" transform="translate(1731.65625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(1805.453125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1865.75 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(1914.84375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1975.140625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-147" transform="translate(2000.140625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-142" transform="translate(2037.03125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13f" transform="translate(2091.4375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-137" transform="translate(2122.734375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2180.03125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-147" transform="translate(2205.03125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(2242.328125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2302.625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2351.71875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13a" transform="translate(2376.71875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-148" transform="translate(2431.015625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2488.8125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-146" transform="translate(2537.90625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-146" transform="translate(2580.40625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2623.90625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(2673 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2714.296875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13f" transform="translate(2739.296875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-134" transform="translate(2770.59375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-136" transform="translate(2821 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13e" transform="translate(2868.796875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2925.203125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-137" transform="translate(2975 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(3032.296875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-147" transform="translate(3057.296875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(3094.59375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(3154.890625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(3203.984375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(3228.984375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(3270.28125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-136" transform="translate(3320.078125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-142" transform="translate(3367.875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(3422.28125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-137" transform="translate(3463.578125 0)"/>
    </g>
   </g>
   <g id="text_19">

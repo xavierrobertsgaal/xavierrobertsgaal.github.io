@@ -1123,64 +1123,201 @@ L 480.331012 219.276242
    </g>
   </g>
   <g id="text_19">
-   <!-- Most of the shift in clue choice also appeared for the archive -->
+   <!-- Spymasters changed their clues even when the report concerned an archive -->
    <g style="fill: #203446" transform="translate(21.42 31.519263) scale(0.187895 -0.187895)">
     <defs>
-     <path id="Spectral-SemiBold-15" d="M 314 0
-L 314 102
-L 845 365
-L 973 3859
-L 422 4122
-L 422 4224
-L 1843 4224
-L 3206 1069
-L 4563 4224
-L 5926 4224
-L 5926 4122
-L 5382 3904
-L 5491 365
-L 5958 102
-L 5958 0
-L 4211 0
-L 4211 102
-L 4710 358
-L 4646 3443
-L 3162 -32
-L 2829 -32
-L 1344 3418
-L 1261 358
-L 1805 102
-L 1805 0
-L 314 0
+     <path id="Spectral-SemiBold-1b" d="M 1715 -64
+Q 1306 -64 1005 16
+Q 704 96 403 250
+L 339 1318
+L 448 1318
+L 838 582
+Q 1235 256 1670 256
+Q 2029 256 2246 432
+Q 2464 608 2464 934
+Q 2464 1178 2352 1328
+Q 2240 1478 2009 1603
+Q 1779 1728 1414 1894
+Q 960 2112 717 2365
+Q 474 2618 474 3046
+Q 474 3283 592 3507
+Q 710 3731 915 3907
+Q 1120 4083 1376 4185
+Q 1632 4288 1894 4288
+Q 2214 4288 2492 4214
+Q 2771 4141 3027 4006
+L 3091 2982
+L 2989 2982
+L 2598 3686
+Q 2413 3827 2249 3897
+Q 2086 3968 1882 3968
+Q 1613 3968 1437 3789
+Q 1261 3610 1261 3334
+Q 1261 3046 1453 2870
+Q 1645 2694 2093 2483
+Q 2483 2304 2732 2131
+Q 2982 1958 3104 1740
+Q 3226 1523 3226 1203
+Q 3226 896 3094 662
+Q 2963 429 2742 265
+Q 2522 102 2253 19
+Q 1984 -64 1715 -64
 z
 " transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-142" d="M 1741 -64
-Q 1299 -64 966 137
-Q 634 339 448 684
-Q 262 1030 262 1453
-Q 262 1875 448 2217
-Q 634 2560 966 2765
-Q 1299 2970 1741 2970
-Q 2182 2970 2515 2765
-Q 2848 2560 3033 2217
-Q 3219 1875 3219 1453
-Q 3219 1030 3033 684
-Q 2848 339 2515 137
-Q 2182 -64 1741 -64
+     <path id="Spectral-SemiBold-143" d="M 243 -1472
+L 243 -1370
+L 659 -1165
+L 659 2214
+L 262 2528
+L 262 2592
+L 1274 2970
+L 1338 2970
+L 1389 2579
+L 1427 2579
+Q 1670 2784 1891 2877
+Q 2112 2970 2368 2970
+Q 2669 2970 2915 2800
+Q 3162 2630 3309 2320
+Q 3456 2010 3456 1581
+Q 3456 1062 3254 694
+Q 3053 326 2720 131
+Q 2387 -64 1984 -64
+Q 1651 -64 1402 0
+L 1402 -1165
+L 1882 -1370
+L 1882 -1472
+L 243 -1472
 z
-M 1818 237
-Q 2035 237 2172 390
-Q 2310 544 2374 793
-Q 2438 1043 2438 1325
-Q 2438 1670 2361 1977
-Q 2285 2285 2115 2480
-Q 1946 2675 1677 2675
-Q 1459 2675 1318 2521
-Q 1178 2368 1110 2118
-Q 1043 1869 1043 1587
-Q 1043 1242 1123 931
-Q 1203 621 1376 429
-Q 1549 237 1818 237
+M 1914 2477
+Q 1658 2477 1402 2323
+L 1402 493
+Q 1651 262 2042 262
+Q 2214 262 2368 364
+Q 2522 467 2621 710
+Q 2720 954 2720 1382
+Q 2720 1946 2477 2211
+Q 2234 2477 1914 2477
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-14c" d="M -198 2906
+L 1472 2906
+L 1472 2803
+L 1024 2611
+L 1024 2586
+L 1792 954
+L 1824 954
+L 2438 2554
+L 2438 2586
+L 2016 2803
+L 2016 2906
+L 3251 2906
+L 3251 2803
+L 2790 2586
+L 1414 -762
+Q 1286 -1062 1168 -1232
+Q 1050 -1402 906 -1469
+Q 762 -1536 570 -1536
+Q 416 -1536 361 -1488
+Q 307 -1440 307 -1274
+L 307 -934
+L 966 -934
+Q 1075 -800 1171 -611
+Q 1267 -422 1421 -64
+L 1446 6
+L 211 2618
+L -198 2803
+L -198 2906
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-140" d="M 243 0
+L 243 102
+L 659 307
+L 659 2240
+L 262 2528
+L 262 2592
+L 1274 2970
+L 1338 2970
+L 1395 2496
+L 1427 2496
+Q 1658 2726 1872 2848
+Q 2086 2970 2362 2970
+Q 2675 2970 2896 2832
+Q 3117 2694 3187 2426
+L 3206 2426
+Q 3462 2688 3689 2829
+Q 3917 2970 4218 2970
+Q 4589 2970 4825 2774
+Q 5062 2579 5062 2195
+L 5062 307
+L 5478 102
+L 5478 0
+L 3942 0
+L 3942 102
+L 4320 307
+L 4320 1920
+Q 4320 2163 4179 2294
+Q 4038 2426 3814 2426
+Q 3642 2426 3482 2365
+Q 3322 2304 3213 2195
+L 3213 307
+L 3584 102
+L 3584 0
+L 2112 0
+L 2112 102
+L 2470 307
+L 2470 1920
+Q 2470 2163 2329 2294
+Q 2189 2426 1965 2426
+Q 1824 2426 1664 2374
+Q 1504 2323 1402 2234
+L 1402 307
+L 1754 102
+L 1754 0
+L 243 0
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-134" d="M 979 -64
+Q 653 -64 451 128
+Q 250 320 250 640
+Q 250 973 467 1187
+Q 685 1402 1261 1542
+L 1882 1696
+L 1882 2118
+Q 1882 2355 1731 2502
+Q 1581 2650 1357 2650
+Q 1267 2650 1177 2630
+Q 1088 2611 979 2560
+L 979 1933
+L 512 1933
+Q 403 1933 361 1984
+Q 320 2035 320 2163
+Q 320 2349 493 2534
+Q 666 2720 950 2845
+Q 1235 2970 1574 2970
+Q 2074 2970 2349 2768
+Q 2624 2566 2624 2202
+L 2624 454
+Q 2669 410 2749 381
+Q 2829 352 2950 352
+L 3162 352
+L 3181 333
+L 3181 275
+Q 3104 147 2944 41
+Q 2784 -64 2534 -64
+Q 2298 -64 2147 48
+Q 1997 160 1926 352
+L 1882 352
+Q 1709 160 1475 48
+Q 1242 -64 979 -64
+z
+M 954 806
+Q 954 608 1072 505
+Q 1190 403 1402 403
+Q 1626 403 1882 512
+L 1882 1453
+Q 1478 1370 1280 1277
+Q 1082 1184 1018 1069
+Q 954 954 954 806
 z
 " transform="scale(0.015625)"/>
      <path id="Spectral-SemiBold-146" d="M 1350 -64
@@ -1242,35 +1379,84 @@ Q 2125 186 1904 61
 Q 1683 -64 1382 -64
 z
 " transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-138" d="M 1664 -64
+Q 1018 -64 646 313
+Q 275 691 275 1318
+Q 275 1805 476 2176
+Q 678 2547 1017 2758
+Q 1357 2970 1766 2970
+Q 2278 2970 2566 2618
+Q 2854 2266 2861 1626
+L 2835 1594
+L 992 1594
+Q 992 1312 1094 1072
+Q 1197 832 1424 685
+Q 1651 538 2035 538
+Q 2214 538 2419 592
+Q 2624 646 2848 762
+L 2867 762
+L 2867 672
+Q 2714 358 2400 147
+Q 2086 -64 1664 -64
+z
+M 1638 2682
+Q 1382 2682 1219 2474
+Q 1056 2266 1011 1882
+L 2240 1882
+Q 2182 2323 2032 2502
+Q 1882 2682 1638 2682
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-145" d="M 262 0
+L 262 102
+L 678 307
+L 678 2214
+L 282 2528
+L 282 2592
+L 1293 2970
+L 1350 2970
+L 1414 2374
+L 1440 2374
+Q 1664 2694 1856 2825
+Q 2048 2957 2240 2957
+Q 2400 2957 2493 2883
+Q 2586 2810 2586 2675
+Q 2586 2637 2560 2541
+L 2483 2240
+L 1856 2381
+Q 1600 2291 1414 2054
+L 1414 307
+L 1907 102
+L 1907 0
+L 262 0
+z
+" transform="scale(0.015625)"/>
      <path id="Spectral-SemiBold-3" transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-139" d="M 282 0
-L 282 102
-L 698 307
-L 698 2611
-L 205 2611
-L 205 2906
-L 698 2906
-L 698 3078
-Q 698 3341 838 3638
-Q 979 3936 1216 4198
-Q 1453 4461 1737 4627
-Q 2022 4794 2310 4794
-Q 2490 4794 2566 4730
-Q 2643 4666 2643 4576
-Q 2643 4550 2636 4515
-Q 2630 4480 2624 4442
-L 2554 4141
-L 1754 4346
-Q 1606 4211 1523 3939
-Q 1440 3667 1440 3264
-L 1440 2906
-L 2234 2906
-L 2234 2611
-L 1440 2611
-L 1440 301
-L 1914 102
-L 1914 0
-L 282 0
+     <path id="Spectral-SemiBold-136" d="M 1638 -64
+Q 1229 -64 921 109
+Q 614 282 444 592
+Q 275 902 275 1318
+Q 275 1805 489 2176
+Q 704 2547 1075 2758
+Q 1446 2970 1907 2970
+Q 2214 2970 2419 2874
+Q 2624 2778 2729 2656
+Q 2835 2534 2835 2445
+Q 2835 2342 2714 2253
+L 2470 2054
+L 1926 2694
+Q 1882 2701 1843 2701
+Q 1581 2701 1385 2553
+Q 1190 2406 1088 2163
+Q 986 1920 986 1619
+Q 986 1107 1251 822
+Q 1517 538 1997 538
+Q 2182 538 2384 592
+Q 2586 646 2816 762
+L 2835 762
+L 2835 672
+Q 2682 365 2371 150
+Q 2061 -64 1638 -64
 z
 " transform="scale(0.015625)"/>
      <path id="Spectral-SemiBold-13b" d="M 243 0
@@ -1304,105 +1490,6 @@ L 1779 0
 L 243 0
 z
 " transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-138" d="M 1664 -64
-Q 1018 -64 646 313
-Q 275 691 275 1318
-Q 275 1805 476 2176
-Q 678 2547 1017 2758
-Q 1357 2970 1766 2970
-Q 2278 2970 2566 2618
-Q 2854 2266 2861 1626
-L 2835 1594
-L 992 1594
-Q 992 1312 1094 1072
-Q 1197 832 1424 685
-Q 1651 538 2035 538
-Q 2214 538 2419 592
-Q 2624 646 2848 762
-L 2867 762
-L 2867 672
-Q 2714 358 2400 147
-Q 2086 -64 1664 -64
-z
-M 1638 2682
-Q 1382 2682 1219 2474
-Q 1056 2266 1011 1882
-L 2240 1882
-Q 2182 2323 2032 2502
-Q 1882 2682 1638 2682
-z
-" transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-13c" d="M 1037 3654
-Q 851 3654 729 3779
-Q 608 3904 608 4090
-Q 608 4275 729 4396
-Q 851 4518 1037 4518
-Q 1222 4518 1347 4396
-Q 1472 4275 1472 4090
-Q 1472 3904 1347 3779
-Q 1222 3654 1037 3654
-z
-M 269 0
-L 269 102
-L 685 307
-L 685 2240
-L 288 2547
-L 288 2618
-L 1363 2970
-L 1427 2970
-L 1427 307
-L 1818 102
-L 1818 0
-L 269 0
-z
-" transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-594" d="M 282 0
-L 282 102
-L 698 307
-L 698 2611
-L 205 2611
-L 205 2906
-L 698 2906
-L 698 3078
-Q 698 3341 838 3638
-Q 979 3936 1216 4198
-Q 1453 4461 1737 4627
-Q 2022 4794 2310 4794
-Q 2490 4794 2566 4730
-Q 2643 4666 2643 4576
-Q 2643 4550 2636 4515
-Q 2630 4480 2624 4442
-L 2554 4141
-L 1754 4346
-Q 1606 4211 1523 3939
-Q 1440 3667 1440 3264
-L 1440 2906
-L 2950 2906
-L 3520 3610
-L 3610 3610
-L 3610 2906
-L 4474 2906
-L 4474 2611
-L 3610 2611
-L 3610 710
-Q 3610 550 3750 470
-Q 3891 390 4090 390
-Q 4205 390 4304 403
-Q 4403 416 4493 435
-L 4512 429
-L 4512 339
-Q 4422 186 4198 61
-Q 3974 -64 3680 -64
-Q 3328 -64 3097 102
-Q 2867 269 2867 570
-L 2867 2611
-L 1440 2611
-L 1440 301
-L 1914 102
-L 1914 0
-L 282 0
-z
-" transform="scale(0.015625)"/>
      <path id="Spectral-SemiBold-141" d="M 243 0
 L 243 102
 L 659 307
@@ -1434,31 +1521,124 @@ L 1779 0
 L 243 0
 z
 " transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-136" d="M 1638 -64
-Q 1229 -64 921 109
-Q 614 282 444 592
-Q 275 902 275 1318
-Q 275 1805 489 2176
-Q 704 2547 1075 2758
-Q 1446 2970 1907 2970
-Q 2214 2970 2419 2874
-Q 2624 2778 2729 2656
-Q 2835 2534 2835 2445
-Q 2835 2342 2714 2253
-L 2470 2054
-L 1926 2694
-Q 1882 2701 1843 2701
-Q 1581 2701 1385 2553
-Q 1190 2406 1088 2163
-Q 986 1920 986 1619
-Q 986 1107 1251 822
-Q 1517 538 1997 538
-Q 2182 538 2384 592
-Q 2586 646 2816 762
-L 2835 762
-L 2835 672
-Q 2682 365 2371 150
-Q 2061 -64 1638 -64
+     <path id="Spectral-SemiBold-13a" d="M 1606 1043
+Q 1434 1043 1267 1088
+Q 1101 1005 1046 912
+Q 992 819 992 730
+Q 992 614 1094 544
+Q 1197 474 1421 474
+L 2202 474
+Q 2688 474 2921 256
+Q 3155 38 3155 -384
+Q 3155 -672 2972 -934
+Q 2790 -1197 2444 -1366
+Q 2099 -1536 1606 -1536
+Q 1030 -1536 755 -1286
+Q 480 -1037 480 -691
+Q 480 -557 544 -416
+L 947 -128
+L 947 -115
+Q 723 -45 604 115
+Q 486 275 486 499
+Q 486 589 505 675
+Q 525 762 563 851
+L 1050 1171
+Q 800 1293 649 1513
+Q 499 1734 499 2010
+Q 499 2278 643 2496
+Q 787 2714 1040 2838
+Q 1293 2963 1606 2963
+Q 1760 2963 1926 2924
+Q 2093 2886 2189 2835
+L 3181 2899
+L 3181 2528
+L 2496 2579
+L 2483 2566
+Q 2586 2464 2653 2313
+Q 2720 2163 2720 2010
+Q 2720 1734 2573 1516
+Q 2426 1299 2173 1171
+Q 1920 1043 1606 1043
+z
+M 1651 1312
+Q 1856 1312 1968 1501
+Q 2080 1690 2080 1990
+Q 2080 2323 1936 2512
+Q 1792 2701 1581 2701
+Q 1376 2701 1257 2518
+Q 1139 2336 1139 2022
+Q 1139 1690 1283 1501
+Q 1427 1312 1651 1312
+z
+M 979 -550
+Q 979 -883 1184 -1097
+Q 1389 -1312 1715 -1312
+Q 2086 -1312 2313 -1117
+Q 2541 -922 2541 -653
+Q 2541 -422 2419 -294
+Q 2298 -166 1926 -166
+L 1312 -166
+Q 1267 -166 1235 -166
+Q 1101 -211 1040 -313
+Q 979 -416 979 -550
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-137" d="M 1331 -64
+Q 1030 -64 780 96
+Q 531 256 384 550
+Q 237 845 237 1242
+Q 237 1786 438 2170
+Q 640 2554 985 2762
+Q 1331 2970 1760 2970
+Q 2067 2970 2298 2912
+L 2298 4070
+L 1869 4390
+L 1869 4448
+L 2976 4800
+L 3040 4800
+L 3040 288
+L 3488 102
+L 3488 0
+L 2362 0
+L 2304 320
+L 2266 320
+Q 2022 122 1801 29
+Q 1581 -64 1331 -64
+z
+M 979 1421
+Q 979 909 1222 669
+Q 1466 429 1786 429
+Q 2042 429 2298 582
+L 2298 2413
+Q 2182 2522 2057 2579
+Q 1933 2637 1779 2637
+Q 1562 2637 1379 2528
+Q 1197 2419 1088 2153
+Q 979 1888 979 1421
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-13c" d="M 1037 3654
+Q 851 3654 729 3779
+Q 608 3904 608 4090
+Q 608 4275 729 4396
+Q 851 4518 1037 4518
+Q 1222 4518 1347 4396
+Q 1472 4275 1472 4090
+Q 1472 3904 1347 3779
+Q 1222 3654 1037 3654
+z
+M 269 0
+L 269 102
+L 685 307
+L 685 2240
+L 288 2547
+L 288 2618
+L 1363 2970
+L 1427 2970
+L 1427 307
+L 1818 102
+L 1818 0
+L 269 0
 z
 " transform="scale(0.015625)"/>
      <path id="Spectral-SemiBold-13f" d="M 224 0
@@ -1501,143 +1681,6 @@ Q 2131 173 1913 54
 Q 1696 -64 1414 -64
 z
 " transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-134" d="M 979 -64
-Q 653 -64 451 128
-Q 250 320 250 640
-Q 250 973 467 1187
-Q 685 1402 1261 1542
-L 1882 1696
-L 1882 2118
-Q 1882 2355 1731 2502
-Q 1581 2650 1357 2650
-Q 1267 2650 1177 2630
-Q 1088 2611 979 2560
-L 979 1933
-L 512 1933
-Q 403 1933 361 1984
-Q 320 2035 320 2163
-Q 320 2349 493 2534
-Q 666 2720 950 2845
-Q 1235 2970 1574 2970
-Q 2074 2970 2349 2768
-Q 2624 2566 2624 2202
-L 2624 454
-Q 2669 410 2749 381
-Q 2829 352 2950 352
-L 3162 352
-L 3181 333
-L 3181 275
-Q 3104 147 2944 41
-Q 2784 -64 2534 -64
-Q 2298 -64 2147 48
-Q 1997 160 1926 352
-L 1882 352
-Q 1709 160 1475 48
-Q 1242 -64 979 -64
-z
-M 954 806
-Q 954 608 1072 505
-Q 1190 403 1402 403
-Q 1626 403 1882 512
-L 1882 1453
-Q 1478 1370 1280 1277
-Q 1082 1184 1018 1069
-Q 954 954 954 806
-z
-" transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-143" d="M 243 -1472
-L 243 -1370
-L 659 -1165
-L 659 2214
-L 262 2528
-L 262 2592
-L 1274 2970
-L 1338 2970
-L 1389 2579
-L 1427 2579
-Q 1670 2784 1891 2877
-Q 2112 2970 2368 2970
-Q 2669 2970 2915 2800
-Q 3162 2630 3309 2320
-Q 3456 2010 3456 1581
-Q 3456 1062 3254 694
-Q 3053 326 2720 131
-Q 2387 -64 1984 -64
-Q 1651 -64 1402 0
-L 1402 -1165
-L 1882 -1370
-L 1882 -1472
-L 243 -1472
-z
-M 1914 2477
-Q 1658 2477 1402 2323
-L 1402 493
-Q 1651 262 2042 262
-Q 2214 262 2368 364
-Q 2522 467 2621 710
-Q 2720 954 2720 1382
-Q 2720 1946 2477 2211
-Q 2234 2477 1914 2477
-z
-" transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-145" d="M 262 0
-L 262 102
-L 678 307
-L 678 2214
-L 282 2528
-L 282 2592
-L 1293 2970
-L 1350 2970
-L 1414 2374
-L 1440 2374
-Q 1664 2694 1856 2825
-Q 2048 2957 2240 2957
-Q 2400 2957 2493 2883
-Q 2586 2810 2586 2675
-Q 2586 2637 2560 2541
-L 2483 2240
-L 1856 2381
-Q 1600 2291 1414 2054
-L 1414 307
-L 1907 102
-L 1907 0
-L 262 0
-z
-" transform="scale(0.015625)"/>
-     <path id="Spectral-SemiBold-137" d="M 1331 -64
-Q 1030 -64 780 96
-Q 531 256 384 550
-Q 237 845 237 1242
-Q 237 1786 438 2170
-Q 640 2554 985 2762
-Q 1331 2970 1760 2970
-Q 2067 2970 2298 2912
-L 2298 4070
-L 1869 4390
-L 1869 4448
-L 2976 4800
-L 3040 4800
-L 3040 288
-L 3488 102
-L 3488 0
-L 2362 0
-L 2304 320
-L 2266 320
-Q 2022 122 1801 29
-Q 1581 -64 1331 -64
-z
-M 979 1421
-Q 979 909 1222 669
-Q 1466 429 1786 429
-Q 2042 429 2298 582
-L 2298 2413
-Q 2182 2522 2057 2579
-Q 1933 2637 1779 2637
-Q 1562 2637 1379 2528
-Q 1197 2419 1088 2153
-Q 979 1888 979 1421
-z
-" transform="scale(0.015625)"/>
      <path id="Spectral-SemiBold-149" d="M 1414 0
 L 218 2618
 L -192 2803
@@ -1659,73 +1702,141 @@ L 1613 0
 L 1414 0
 z
 " transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-14a" d="M 1248 0
+L 218 2618
+L -192 2803
+L -192 2906
+L 1498 2906
+L 1498 2803
+L 1024 2611
+L 1024 2586
+L 1613 1018
+L 1645 1018
+L 2451 2906
+L 2650 2906
+L 3475 1024
+L 3501 1024
+L 4090 2554
+L 4090 2586
+L 3661 2803
+L 3661 2906
+L 4922 2906
+L 4922 2803
+L 4461 2579
+L 3360 0
+L 3162 0
+L 2317 1882
+L 1446 0
+L 1248 0
+z
+" transform="scale(0.015625)"/>
+     <path id="Spectral-SemiBold-142" d="M 1741 -64
+Q 1299 -64 966 137
+Q 634 339 448 684
+Q 262 1030 262 1453
+Q 262 1875 448 2217
+Q 634 2560 966 2765
+Q 1299 2970 1741 2970
+Q 2182 2970 2515 2765
+Q 2848 2560 3033 2217
+Q 3219 1875 3219 1453
+Q 3219 1030 3033 684
+Q 2848 339 2515 137
+Q 2182 -64 1741 -64
+z
+M 1818 237
+Q 2035 237 2172 390
+Q 2310 544 2374 793
+Q 2438 1043 2438 1325
+Q 2438 1670 2361 1977
+Q 2285 2285 2115 2480
+Q 1946 2675 1677 2675
+Q 1459 2675 1318 2521
+Q 1178 2368 1110 2118
+Q 1043 1869 1043 1587
+Q 1043 1242 1123 931
+Q 1203 621 1376 429
+Q 1549 237 1818 237
+z
+" transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#Spectral-SemiBold-15"/>
-    <use xlink:href="#Spectral-SemiBold-142" transform="translate(98 0)"/>
-    <use xlink:href="#Spectral-SemiBold-146" transform="translate(152.40625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-147" transform="translate(195.3125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(232.609375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-142" transform="translate(257.609375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-139" transform="translate(311.609375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(347.515625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-147" transform="translate(372.515625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(409.8125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(470.109375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(519.203125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-146" transform="translate(544.203125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(587.703125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13c" transform="translate(647.703125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-594" transform="translate(680.203125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(753.40625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13c" transform="translate(778.40625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-141" transform="translate(810.90625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(871.203125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-136" transform="translate(896.203125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13f" transform="translate(944 0)"/>
-    <use xlink:href="#Spectral-SemiBold-148" transform="translate(975.296875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1033.09375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1082.1875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-136" transform="translate(1107.1875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(1154.984375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-142" transform="translate(1215.28125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13c" transform="translate(1269.6875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-136" transform="translate(1302.1875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1349.984375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1399.078125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-134" transform="translate(1424.078125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13f" transform="translate(1474.1875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-146" transform="translate(1505.484375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-142" transform="translate(1548.984375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1603.390625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-134" transform="translate(1628.390625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-143" transform="translate(1678.796875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-143" transform="translate(1736.796875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1795.796875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-134" transform="translate(1845.1875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-145" transform="translate(1895.59375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1936.890625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-137" transform="translate(1986.6875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2043.984375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-139" transform="translate(2068.984375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-142" transform="translate(2104.484375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-145" transform="translate(2158.890625 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2200.1875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-147" transform="translate(2225.1875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(2262.484375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2322.78125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2371.875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-134" transform="translate(2396.875 0)"/>
-    <use xlink:href="#Spectral-SemiBold-145" transform="translate(2447.28125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-136" transform="translate(2488.578125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(2536.375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-13c" transform="translate(2596.375 0)"/>
-    <use xlink:href="#Spectral-SemiBold-149" transform="translate(2629.28125 0)"/>
-    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2677.078125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-1b"/>
+    <use xlink:href="#Spectral-SemiBold-143" transform="translate(55.5 0)"/>
+    <use xlink:href="#Spectral-SemiBold-14c" transform="translate(113.90625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-140" transform="translate(162.40625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-134" transform="translate(250.515625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-146" transform="translate(300.921875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-147" transform="translate(343.828125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(380.71875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(429.8125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-146" transform="translate(471.109375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(514.609375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-136" transform="translate(539.609375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(587.40625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-134" transform="translate(647.40625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(697.8125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13a" transform="translate(757.8125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(811.515625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-137" transform="translate(861.3125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(918.609375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-147" transform="translate(943.609375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(980.90625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1041.203125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13c" transform="translate(1090.296875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(1122.796875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1164.09375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-136" transform="translate(1189.09375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13f" transform="translate(1236.890625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-148" transform="translate(1268.1875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1325.984375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-146" transform="translate(1375.078125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1418.578125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1443.578125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-149" transform="translate(1493.078125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1540.875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(1589.96875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1650.265625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-14a" transform="translate(1675.265625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(1749.0625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(1809.359375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(1858.453125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(1918.75 0)"/>
+    <use xlink:href="#Spectral-SemiBold-147" transform="translate(1943.75 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(1981.046875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2041.34375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2090.4375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(2115.4375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2156.734375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-143" transform="translate(2205.828125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-142" transform="translate(2264.828125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(2319.234375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-147" transform="translate(2360.53125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2397.828125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-136" transform="translate(2422.828125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-142" transform="translate(2470.625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(2525.03125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-136" transform="translate(2585.328125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2633.125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(2682.21875 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(2723.515625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(2783.8125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-137" transform="translate(2833.609375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(2890.90625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-134" transform="translate(2915.90625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-141" transform="translate(2966.3125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-3" transform="translate(3026.609375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-134" transform="translate(3051.609375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-145" transform="translate(3102.015625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-136" transform="translate(3143.3125 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13b" transform="translate(3191.109375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-13c" transform="translate(3251.109375 0)"/>
+    <use xlink:href="#Spectral-SemiBold-149" transform="translate(3284.015625 0)"/>
+    <use xlink:href="#Spectral-SemiBold-138" transform="translate(3331.8125 0)"/>
    </g>
   </g>
   <g id="text_20">
-   <!-- Same status -->
-   <g style="fill: #596977" transform="translate(191.10758 60.571534) scale(0.114825 -0.114825)">
+   <!-- Same -->
+   <g style="fill: #596977" transform="translate(228.113383 60.571534) scale(0.114825 -0.114825)">
     <defs>
      <path id="Arial-BoldMT-36" d="M 231 1491
 L 1131 1578
@@ -1856,99 +1967,16 @@ Q 1116 2303 1119 1944
 L 2431 1944
 z
 " transform="scale(0.015625)"/>
-     <path id="Arial-BoldMT-3" transform="scale(0.015625)"/>
-     <path id="Arial-BoldMT-56" d="M 150 947
-L 1031 1081
-Q 1088 825 1259 692
-Q 1431 559 1741 559
-Q 2081 559 2253 684
-Q 2369 772 2369 919
-Q 2369 1019 2306 1084
-Q 2241 1147 2013 1200
-Q 950 1434 666 1628
-Q 272 1897 272 2375
-Q 272 2806 612 3100
-Q 953 3394 1669 3394
-Q 2350 3394 2681 3172
-Q 3013 2950 3138 2516
-L 2309 2363
-Q 2256 2556 2107 2659
-Q 1959 2763 1684 2763
-Q 1338 2763 1188 2666
-Q 1088 2597 1088 2488
-Q 1088 2394 1175 2328
-Q 1294 2241 1995 2081
-Q 2697 1922 2975 1691
-Q 3250 1456 3250 1038
-Q 3250 581 2869 253
-Q 2488 -75 1741 -75
-Q 1063 -75 667 200
-Q 272 475 150 947
-z
-" transform="scale(0.015625)"/>
-     <path id="Arial-BoldMT-57" d="M 1981 3319
-L 1981 2619
-L 1381 2619
-L 1381 1281
-Q 1381 875 1398 808
-Q 1416 741 1477 697
-Q 1538 653 1625 653
-Q 1747 653 1978 738
-L 2053 56
-Q 1747 -75 1359 -75
-Q 1122 -75 931 4
-Q 741 84 652 211
-Q 563 338 528 553
-Q 500 706 500 1172
-L 500 2619
-L 97 2619
-L 97 3319
-L 500 3319
-L 500 3978
-L 1381 4491
-L 1381 3319
-L 1981 3319
-z
-" transform="scale(0.015625)"/>
-     <path id="Arial-BoldMT-58" d="M 2644 0
-L 2644 497
-Q 2463 231 2167 78
-Q 1872 -75 1544 -75
-Q 1209 -75 943 72
-Q 678 219 559 484
-Q 441 750 441 1219
-L 441 3319
-L 1319 3319
-L 1319 1794
-Q 1319 1094 1367 936
-Q 1416 778 1544 686
-Q 1672 594 1869 594
-Q 2094 594 2272 717
-Q 2450 841 2515 1023
-Q 2581 1206 2581 1919
-L 2581 3319
-L 3459 3319
-L 3459 0
-L 2644 0
-z
-" transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#Arial-BoldMT-36"/>
     <use xlink:href="#Arial-BoldMT-44" transform="translate(66.703125 0)"/>
     <use xlink:href="#Arial-BoldMT-50" transform="translate(122.3125 0)"/>
     <use xlink:href="#Arial-BoldMT-48" transform="translate(211.234375 0)"/>
-    <use xlink:href="#Arial-BoldMT-3" transform="translate(266.84375 0)"/>
-    <use xlink:href="#Arial-BoldMT-56" transform="translate(294.625 0)"/>
-    <use xlink:href="#Arial-BoldMT-57" transform="translate(350.234375 0)"/>
-    <use xlink:href="#Arial-BoldMT-44" transform="translate(383.53125 0)"/>
-    <use xlink:href="#Arial-BoldMT-57" transform="translate(439.140625 0)"/>
-    <use xlink:href="#Arial-BoldMT-58" transform="translate(472.4375 0)"/>
-    <use xlink:href="#Arial-BoldMT-56" transform="translate(533.515625 0)"/>
    </g>
   </g>
   <g id="text_21">
-   <!-- Opposite status -->
-   <g style="fill: #596977" transform="translate(294.515279 60.571534) scale(0.114825 -0.114825)">
+   <!-- Opposite -->
+   <g style="fill: #596977" transform="translate(331.521082 60.571534) scale(0.114825 -0.114825)">
     <defs>
      <path id="Arial-BoldMT-32" d="M 278 2263
 Q 278 2963 488 3438
@@ -2022,6 +2050,35 @@ Q 1625 2678 1390 2415
 Q 1156 2153 1156 1659
 z
 " transform="scale(0.015625)"/>
+     <path id="Arial-BoldMT-56" d="M 150 947
+L 1031 1081
+Q 1088 825 1259 692
+Q 1431 559 1741 559
+Q 2081 559 2253 684
+Q 2369 772 2369 919
+Q 2369 1019 2306 1084
+Q 2241 1147 2013 1200
+Q 950 1434 666 1628
+Q 272 1897 272 2375
+Q 272 2806 612 3100
+Q 953 3394 1669 3394
+Q 2350 3394 2681 3172
+Q 3013 2950 3138 2516
+L 2309 2363
+Q 2256 2556 2107 2659
+Q 1959 2763 1684 2763
+Q 1338 2763 1188 2666
+Q 1088 2597 1088 2488
+Q 1088 2394 1175 2328
+Q 1294 2241 1995 2081
+Q 2697 1922 2975 1691
+Q 3250 1456 3250 1038
+Q 3250 581 2869 253
+Q 2488 -75 1741 -75
+Q 1063 -75 667 200
+Q 272 475 150 947
+z
+" transform="scale(0.015625)"/>
      <path id="Arial-BoldMT-4c" d="M 459 3769
 L 459 4581
 L 1338 4581
@@ -2035,6 +2092,30 @@ L 1338 0
 L 459 0
 z
 " transform="scale(0.015625)"/>
+     <path id="Arial-BoldMT-57" d="M 1981 3319
+L 1981 2619
+L 1381 2619
+L 1381 1281
+Q 1381 875 1398 808
+Q 1416 741 1477 697
+Q 1538 653 1625 653
+Q 1747 653 1978 738
+L 2053 56
+Q 1747 -75 1359 -75
+Q 1122 -75 931 4
+Q 741 84 652 211
+Q 563 338 528 553
+Q 500 706 500 1172
+L 500 2619
+L 97 2619
+L 97 3319
+L 500 3319
+L 500 3978
+L 1381 4491
+L 1381 3319
+L 1981 3319
+z
+" transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#Arial-BoldMT-32"/>
     <use xlink:href="#Arial-BoldMT-53" transform="translate(77.78125 0)"/>
@@ -2044,13 +2125,6 @@ z
     <use xlink:href="#Arial-BoldMT-4c" transform="translate(316.625 0)"/>
     <use xlink:href="#Arial-BoldMT-57" transform="translate(344.40625 0)"/>
     <use xlink:href="#Arial-BoldMT-48" transform="translate(377.703125 0)"/>
-    <use xlink:href="#Arial-BoldMT-3" transform="translate(433.3125 0)"/>
-    <use xlink:href="#Arial-BoldMT-56" transform="translate(461.09375 0)"/>
-    <use xlink:href="#Arial-BoldMT-57" transform="translate(516.703125 0)"/>
-    <use xlink:href="#Arial-BoldMT-44" transform="translate(550 0)"/>
-    <use xlink:href="#Arial-BoldMT-57" transform="translate(605.609375 0)"/>
-    <use xlink:href="#Arial-BoldMT-58" transform="translate(638.90625 0)"/>
-    <use xlink:href="#Arial-BoldMT-56" transform="translate(699.984375 0)"/>
    </g>
   </g>
   <g id="text_22">
@@ -2218,6 +2292,7 @@ Q 4231 1744 4156 1631
 Q 4053 1478 4053 1031
 z
 " transform="scale(0.015625)"/>
+     <path id="Arial-BoldMT-3" transform="scale(0.015625)"/>
      <path id="Arial-BoldMT-26" d="M 3397 1684
 L 4294 1400
 Q 4088 650 3608 286
@@ -2256,41 +2331,59 @@ z
    </g>
   </g>
   <g id="text_24">
-   <!-- Notice about -->
-   <g style="fill: #596977" transform="translate(20.5632 60.571534) scale(0.114825 -0.114825)">
+   <!-- Message about -->
+   <g style="fill: #596977" transform="translate(20.5632 60.571422) scale(0.114825 -0.114825)">
     <defs>
-     <path id="Arial-BoldMT-31" d="M 475 0
-L 475 4581
-L 1375 4581
-L 3250 1522
-L 3250 4581
-L 4109 4581
-L 4109 0
-L 3181 0
-L 1334 2988
-L 1334 0
-L 475 0
+     <path id="Arial-BoldMT-30" d="M 453 0
+L 453 4581
+L 1838 4581
+L 2669 1456
+L 3491 4581
+L 4878 4581
+L 4878 0
+L 4019 0
+L 4019 3606
+L 3109 0
+L 2219 0
+L 1313 3606
+L 1313 0
+L 453 0
 z
 " transform="scale(0.015625)"/>
-     <path id="Arial-BoldMT-46" d="M 3353 2338
-L 2488 2181
-Q 2444 2441 2289 2572
-Q 2134 2703 1888 2703
-Q 1559 2703 1364 2476
-Q 1169 2250 1169 1719
-Q 1169 1128 1367 884
-Q 1566 641 1900 641
-Q 2150 641 2309 783
-Q 2469 925 2534 1272
-L 3397 1125
-Q 3263 531 2881 228
-Q 2500 -75 1859 -75
-Q 1131 -75 698 384
-Q 266 844 266 1656
-Q 266 2478 700 2936
-Q 1134 3394 1875 3394
-Q 2481 3394 2839 3133
-Q 3197 2872 3353 2338
+     <path id="Arial-BoldMT-4a" d="M 378 -219
+L 1381 -341
+Q 1406 -516 1497 -581
+Q 1622 -675 1891 -675
+Q 2234 -675 2406 -572
+Q 2522 -503 2581 -350
+Q 2622 -241 2622 53
+L 2622 538
+Q 2228 0 1628 0
+Q 959 0 569 566
+Q 263 1013 263 1678
+Q 263 2513 664 2953
+Q 1066 3394 1663 3394
+Q 2278 3394 2678 2853
+L 2678 3319
+L 3500 3319
+L 3500 341
+Q 3500 -247 3403 -537
+Q 3306 -828 3131 -993
+Q 2956 -1159 2664 -1253
+Q 2372 -1347 1925 -1347
+Q 1081 -1347 728 -1058
+Q 375 -769 375 -325
+Q 375 -281 378 -219
+z
+M 1163 1728
+Q 1163 1200 1367 954
+Q 1572 709 1872 709
+Q 2194 709 2416 961
+Q 2638 1213 2638 1706
+Q 2638 2222 2425 2472
+Q 2213 2722 1888 2722
+Q 1572 2722 1367 2476
+Q 1163 2231 1163 1728
 z
 " transform="scale(0.015625)"/>
      <path id="Arial-BoldMT-45" d="M 422 0
@@ -2318,25 +2411,69 @@ Q 1713 2722 1503 2476
 Q 1294 2231 1294 1731
 z
 " transform="scale(0.015625)"/>
+     <path id="Arial-BoldMT-58" d="M 2644 0
+L 2644 497
+Q 2463 231 2167 78
+Q 1872 -75 1544 -75
+Q 1209 -75 943 72
+Q 678 219 559 484
+Q 441 750 441 1219
+L 441 3319
+L 1319 3319
+L 1319 1794
+Q 1319 1094 1367 936
+Q 1416 778 1544 686
+Q 1672 594 1869 594
+Q 2094 594 2272 717
+Q 2450 841 2515 1023
+Q 2581 1206 2581 1919
+L 2581 3319
+L 3459 3319
+L 3459 0
+L 2644 0
+z
+" transform="scale(0.015625)"/>
     </defs>
-    <use xlink:href="#Arial-BoldMT-31"/>
-    <use xlink:href="#Arial-BoldMT-52" transform="translate(72.21875 0)"/>
-    <use xlink:href="#Arial-BoldMT-57" transform="translate(133.296875 0)"/>
-    <use xlink:href="#Arial-BoldMT-4c" transform="translate(166.59375 0)"/>
-    <use xlink:href="#Arial-BoldMT-46" transform="translate(194.375 0)"/>
-    <use xlink:href="#Arial-BoldMT-48" transform="translate(249.984375 0)"/>
-    <use xlink:href="#Arial-BoldMT-3" transform="translate(305.59375 0)"/>
-    <use xlink:href="#Arial-BoldMT-44" transform="translate(333.375 0)"/>
-    <use xlink:href="#Arial-BoldMT-45" transform="translate(388.984375 0)"/>
-    <use xlink:href="#Arial-BoldMT-52" transform="translate(450.0625 0)"/>
-    <use xlink:href="#Arial-BoldMT-58" transform="translate(511.140625 0)"/>
-    <use xlink:href="#Arial-BoldMT-57" transform="translate(572.21875 0)"/>
+    <use xlink:href="#Arial-BoldMT-30"/>
+    <use xlink:href="#Arial-BoldMT-48" transform="translate(83.296875 0)"/>
+    <use xlink:href="#Arial-BoldMT-56" transform="translate(138.90625 0)"/>
+    <use xlink:href="#Arial-BoldMT-56" transform="translate(194.515625 0)"/>
+    <use xlink:href="#Arial-BoldMT-44" transform="translate(250.125 0)"/>
+    <use xlink:href="#Arial-BoldMT-4a" transform="translate(305.734375 0)"/>
+    <use xlink:href="#Arial-BoldMT-48" transform="translate(366.8125 0)"/>
+    <use xlink:href="#Arial-BoldMT-3" transform="translate(422.421875 0)"/>
+    <use xlink:href="#Arial-BoldMT-44" transform="translate(450.203125 0)"/>
+    <use xlink:href="#Arial-BoldMT-45" transform="translate(505.8125 0)"/>
+    <use xlink:href="#Arial-BoldMT-52" transform="translate(566.890625 0)"/>
+    <use xlink:href="#Arial-BoldMT-58" transform="translate(627.96875 0)"/>
+    <use xlink:href="#Arial-BoldMT-57" transform="translate(689.046875 0)"/>
    </g>
   </g>
   <g id="text_25">
    <!-- Increase in pairs with different words -->
    <g style="fill: #596977" transform="translate(442.622294 60.571534) scale(0.114825 -0.114825)">
     <defs>
+     <path id="Arial-BoldMT-46" d="M 3353 2338
+L 2488 2181
+Q 2444 2441 2289 2572
+Q 2134 2703 1888 2703
+Q 1559 2703 1364 2476
+Q 1169 2250 1169 1719
+Q 1169 1128 1367 884
+Q 1566 641 1900 641
+Q 2150 641 2309 783
+Q 2469 925 2534 1272
+L 3397 1125
+Q 3263 531 2881 228
+Q 2500 -75 1859 -75
+Q 1131 -75 698 384
+Q 266 844 266 1656
+Q 266 2478 700 2936
+Q 1134 3394 1875 3394
+Q 2481 3394 2839 3133
+Q 3197 2872 3353 2338
+z
+" transform="scale(0.015625)"/>
      <path id="Arial-BoldMT-55" d="M 1300 0
 L 422 0
 L 422 3319

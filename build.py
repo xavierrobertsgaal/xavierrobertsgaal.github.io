@@ -13,7 +13,7 @@ import markdown
 ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
 DIST = ROOT / "dist"
-ASSETS = ["style.css", "script.js", "fishbowl.js", "favicon.svg", "publications.bib", "cv.pdf", "headshot.jpg", "fonts"]
+ASSETS = ["style.css", "script.js", "fishbowl.js", "codenames.html", "codenames-figures", "favicon.svg", "publications.bib", "cv.pdf", "headshot.jpg", "fonts"]
 
 TEMPLATE = """<!doctype html>
 <html lang="en">
